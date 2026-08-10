@@ -1,0 +1,9 @@
+streamlit
+py3Dmol
+torch
+matplotlib
+seaborn
+pandas
+numpy
+biopython
+requests
